@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "description": "Nature- and fruit-inspired 4-role UI color palettes with semantic web tokens and WCAG contrast guidance.",
+  "version": "1.1.0",
+  "description": "Nature- and fruit-inspired 4-role UI color palettes (light and dark mode) with semantic web tokens and WCAG contrast guidance.",
   "palettes": [
     {
       "id": "blueberry",
@@ -264,6 +264,282 @@
         "accent": "#2E6F5E",
         "accent_ink": "#F6F7F2",
         "highlight": "#2E6F5E"
+      }
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "category": "fruit",
+      "mode": "light",
+      "mood": ["calm", "organic", "fresh", "balanced"],
+      "best_for": ["health apps", "sustainability", "nutrition", "calm SaaS"],
+      "swatches": {
+        "rind_dark": { "label": "Forest Rind (Skin)", "hex": "#1F3319" },
+        "leaf_green": { "label": "Orchard Green (Flesh)", "hex": "#A8C852" },
+        "pale_flesh": { "label": "Pale Flesh (Interior)", "hex": "#DCE6B8" },
+        "cream_core": { "label": "Cream (Core)", "hex": "#F5F4E6" }
+      },
+      "tokens": {
+        "bg": "#F5F4E6",
+        "surface": "#DCE6B8",
+        "ink": "#1F3319",
+        "muted": "#4E412F",
+        "accent": "#2E5A23",
+        "accent_ink": "#F5F4E6",
+        "highlight": "#A8C852"
+      }
+    },
+    {
+      "id": "blood-orange",
+      "name": "Blood Orange",
+      "category": "fruit",
+      "mode": "light",
+      "mood": ["vivid", "editorial", "warm", "energetic"],
+      "best_for": ["culinary brands", "magazines", "product launches", "creative studios"],
+      "swatches": {
+        "deep_rind": { "label": "Espresso Rind (Seed)", "hex": "#2B1410" },
+        "blood_flesh": { "label": "Crimson Citrus (Flesh)", "hex": "#B3261E" },
+        "blush_peel": { "label": "Blush Peel (Bloom)", "hex": "#F4D3C3" },
+        "pith_ground": { "label": "Warm Alabaster (Pith)", "hex": "#FCF4EC" }
+      },
+      "tokens": {
+        "bg": "#FCF4EC",
+        "surface": "#F4D3C3",
+        "ink": "#2B1410",
+        "muted": "#6E3024",
+        "accent": "#B3261E",
+        "accent_ink": "#FCF4EC",
+        "highlight": "#F46B30"
+      }
+    },
+    {
+      "id": "malachite-marble",
+      "name": "Malachite & Marble",
+      "category": "scientific-mineral",
+      "mode": "light",
+      "mood": ["precise", "clinical", "refined", "trustworthy"],
+      "best_for": ["analytical labs", "biotech", "clean dashboards", "documentation"],
+      "swatches": {
+        "malachite_deep": { "label": "Malachite (Crystal)", "hex": "#0B6B4F" },
+        "jade_vein": { "label": "Jade Vein (Mineral)", "hex": "#2FA87B" },
+        "veined_marble": { "label": "Veined Marble (Stone)", "hex": "#DFEAE3" },
+        "carrara_ground": { "label": "Carrara (Ground)", "hex": "#F6F8F6" }
+      },
+      "tokens": {
+        "bg": "#F6F8F6",
+        "surface": "#DFEAE3",
+        "ink": "#13241D",
+        "muted": "#3C5E50",
+        "accent": "#0B6B4F",
+        "accent_ink": "#F6F8F6",
+        "highlight": "#2FA87B"
+      }
+    },
+    {
+      "id": "cinnabar-limestone",
+      "name": "Cinnabar & Limestone",
+      "category": "scientific-mineral",
+      "mode": "light",
+      "mood": ["archival", "authoritative", "warm", "classic"],
+      "best_for": ["research journals", "museums", "architecture", "editorial essays"],
+      "swatches": {
+        "basalt_ink": { "label": "Basalt (Rock)", "hex": "#261E19" },
+        "cinnabar_ore": { "label": "Cinnabar (Mineral)", "hex": "#A62B22" },
+        "travertine": { "label": "Travertine (Surface)", "hex": "#EAE2D3" },
+        "limestone": { "label": "Limestone (Ground)", "hex": "#F8F5EE" }
+      },
+      "tokens": {
+        "bg": "#F8F5EE",
+        "surface": "#EAE2D3",
+        "ink": "#261E19",
+        "muted": "#5E493D",
+        "accent": "#A62B22",
+        "accent_ink": "#F8F5EE",
+        "highlight": "#E05245"
+      }
+    },
+    {
+      "id": "matcha-ricepaper",
+      "name": "Matcha & Rice Paper",
+      "category": "botanical",
+      "mode": "light",
+      "mood": ["serene", "minimal", "crafted", "balanced"],
+      "best_for": ["personal sites", "note apps", "wellness", "tea & craft brands"],
+      "swatches": {
+        "roasted_ink": { "label": "Charcoal (Stem)", "hex": "#21261D" },
+        "matcha_leaf": { "label": "Matcha (Leaf)", "hex": "#3F6212" },
+        "tea_foam": { "label": "Tea Foam (Surface)", "hex": "#E3E8D4" },
+        "washi_paper": { "label": "Rice Paper (Ground)", "hex": "#F7F6EE" }
+      },
+      "tokens": {
+        "bg": "#F7F6EE",
+        "surface": "#E3E8D4",
+        "ink": "#21261D",
+        "muted": "#4A5940",
+        "accent": "#3F6212",
+        "accent_ink": "#F7F6EE",
+        "highlight": "#9AB95A"
+      }
+    },
+    {
+      "id": "lavender-chalk",
+      "name": "Lavender & Chalk",
+      "category": "botanical",
+      "mode": "light",
+      "mood": ["gentle", "modern", "thoughtful", "creative"],
+      "best_for": ["design systems", "writing tools", "education", "portfolios"],
+      "swatches": {
+        "slate_plum": { "label": "Dusk Stem (Ink)", "hex": "#221D33" },
+        "lavender_bloom": { "label": "Lavender (Flower)", "hex": "#5B4399" },
+        "soft_stem": { "label": "Mist Petals (Surface)", "hex": "#E7E1F2" },
+        "chalk_ground": { "label": "Chalk (Ground)", "hex": "#F7F5FA" }
+      },
+      "tokens": {
+        "bg": "#F7F5FA",
+        "surface": "#E7E1F2",
+        "ink": "#221D33",
+        "muted": "#534A6E",
+        "accent": "#5B4399",
+        "accent_ink": "#F7F5FA",
+        "highlight": "#B8A2EC"
+      }
+    },
+    {
+      "id": "kelp-seafoam",
+      "name": "Kelp & Seafoam",
+      "category": "coastal",
+      "mode": "light",
+      "mood": ["breezy", "clear", "aquatic", "scientific"],
+      "best_for": ["ocean/climate research", "analytics", "travel", "environmental apps"],
+      "swatches": {
+        "deep_kelp": { "label": "Deep Kelp (Frond)", "hex": "#0F2928" },
+        "tide_teal": { "label": "Tide Teal (Water)", "hex": "#0D6E6B" },
+        "shallow_tide": { "label": "Shallow Tide (Surface)", "hex": "#D4E7E4" },
+        "seafoam_ground": { "label": "Seafoam (Mist)", "hex": "#F2F8F7" }
+      },
+      "tokens": {
+        "bg": "#F2F8F7",
+        "surface": "#D4E7E4",
+        "ink": "#0F2928",
+        "muted": "#345956",
+        "accent": "#0D6E6B",
+        "accent_ink": "#F2F8F7",
+        "highlight": "#63B7B2"
+      }
+    },
+    {
+      "id": "coral-sand",
+      "name": "Coral & Sand",
+      "category": "coastal",
+      "mode": "light",
+      "mood": ["sunny", "warm", "tactile", "inviting"],
+      "best_for": ["hospitality", "consumer apps", "travel journals", "community sites"],
+      "swatches": {
+        "driftwood_ink": { "label": "Driftwood (Bark)", "hex": "#2C221E" },
+        "reef_coral": { "label": "Reef Coral (Shell)", "hex": "#B83B28" },
+        "bleached_shell": { "label": "Bleached Shell (Surface)", "hex": "#F0E3D3" },
+        "dry_sand": { "label": "Dry Sand (Ground)", "hex": "#FBF6EF" }
+      },
+      "tokens": {
+        "bg": "#FBF6EF",
+        "surface": "#F0E3D3",
+        "ink": "#2C221E",
+        "muted": "#664337",
+        "accent": "#B83B28",
+        "accent_ink": "#FBF6EF",
+        "highlight": "#F08C75"
+      }
+    },
+    {
+      "id": "obsidian-amber",
+      "name": "Obsidian & Amber",
+      "category": "dark-nature",
+      "mode": "dark",
+      "mood": ["focused", "technical", "warm-dark", "crisp"],
+      "best_for": ["developer tools", "CLIs", "dark portfolios", "hardware showcases"],
+      "swatches": {
+        "obsidian_ground": { "label": "Obsidian (Glass)", "hex": "#121417" },
+        "basalt_card": { "label": "Basalt (Surface)", "hex": "#1E2229" },
+        "quartz_ink": { "label": "Warm Quartz (Ink)", "hex": "#F2EFE9" },
+        "amber_resin": { "label": "Amber (Resin)", "hex": "#F59E0B" }
+      },
+      "tokens": {
+        "bg": "#121417",
+        "surface": "#1E2229",
+        "ink": "#F2EFE9",
+        "muted": "#B2ACA2",
+        "accent": "#F59E0B",
+        "accent_ink": "#121417",
+        "highlight": "#FBBF24"
+      }
+    },
+    {
+      "id": "midnight-pine",
+      "name": "Midnight Pine",
+      "category": "dark-nature",
+      "mode": "dark",
+      "mood": ["calm", "botanical-dark", "grounded", "modern"],
+      "best_for": ["climate tech", "AI research", "dark dashboards", "coding tools"],
+      "swatches": {
+        "night_conifer": { "label": "Night Pine (Canopy)", "hex": "#0E1714" },
+        "moss_slate": { "label": "Moss Slate (Surface)", "hex": "#182722" },
+        "frost_birch": { "label": "Frost Birch (Ink)", "hex": "#ECF3EF" },
+        "emerald_lichen": { "label": "Lichen (Accent)", "hex": "#34D399" }
+      },
+      "tokens": {
+        "bg": "#0E1714",
+        "surface": "#182722",
+        "ink": "#ECF3EF",
+        "muted": "#A4B8AE",
+        "accent": "#34D399",
+        "accent_ink": "#0E1714",
+        "highlight": "#6EE7B7"
+      }
+    },
+    {
+      "id": "volcanic-basalt",
+      "name": "Volcanic Basalt",
+      "category": "dark-nature",
+      "mode": "dark",
+      "mood": ["bold", "expressive", "high-contrast", "dramatic"],
+      "best_for": ["creative studios", "gaming", "launches", "dark editorial sites"],
+      "swatches": {
+        "basalt_ground": { "label": "Basalt (Lava Rock)", "hex": "#151314" },
+        "pumice_surface": { "label": "Pumice (Surface)", "hex": "#241F22" },
+        "ash_bone": { "label": "Ash Bone (Ink)", "hex": "#F4ECE8" },
+        "ember_coral": { "label": "Ember (Accent)", "hex": "#F97352" }
+      },
+      "tokens": {
+        "bg": "#151314",
+        "surface": "#241F22",
+        "ink": "#F4ECE8",
+        "muted": "#B8A8A2",
+        "accent": "#F97352",
+        "accent_ink": "#151314",
+        "highlight": "#FB923C"
+      }
+    },
+    {
+      "id": "deep-indigo",
+      "name": "Deep Indigo & Mist",
+      "category": "dark-nature",
+      "mode": "dark",
+      "mood": ["analytical", "nocturnal", "sleek", "authoritative"],
+      "best_for": ["data platforms", "astronomy/science", "SaaS dark mode", "docs"],
+      "swatches": {
+        "indigo_night": { "label": "Indigo Night (Sky)", "hex": "#0F172A" },
+        "dusk_slate": { "label": "Dusk Slate (Surface)", "hex": "#1E293B" },
+        "starlight_mist": { "label": "Starlight Mist (Ink)", "hex": "#F1F5F9" },
+        "sky_glacier": { "label": "Glacier Blue (Accent)", "hex": "#60A5FA" }
+      },
+      "tokens": {
+        "bg": "#0F172A",
+        "surface": "#1E293B",
+        "ink": "#F1F5F9",
+        "muted": "#A5B4CE",
+        "accent": "#60A5FA",
+        "accent_ink": "#0F172A",
+        "highlight": "#93C5FD"
       }
     }
   ]

@@ -1,13 +1,12 @@
 ---
 name: nature-color-palettes
 description: >-
-  Apply nature- and fruit-inspired 4-role UI color palettes (Blueberry, Kiwi,
-  Pomegranate, Mango, Dragonfruit, Peach, Passionfruit, Lemon, Grape,
-  Strawberry, Azurite & Quartz, Eucalyptus & Bark) with semantic CSS/Tailwind
-  tokens and WCAG 2.1 contrast verification. Use whenever the user asks for
-  nature-inspired colors, organic/fruit color combinations, cohesive 4-color
-  UI themes, Tailwind/CSS palette tokens, or wants to style a portfolio,
-  landing page, or web app without generic defaults.
+  Apply 24 nature-, fruit-, mineral-, coastal-, and dark-mode 4-role UI color
+  palettes with semantic CSS/Tailwind tokens and WCAG 2.1 contrast verification.
+  Use whenever the user asks for nature-inspired colors, organic/fruit color
+  combinations, cohesive 4-color UI themes, dark-mode nature themes,
+  Tailwind/CSS palette tokens, or wants to style a portfolio, landing page, or
+  web app without generic defaults.
 ---
 
 # Nature Color Palettes
@@ -26,9 +25,10 @@ Natural specimens (fruit, minerals, botanicals) already solve visual hierarchy t
 ## Workflow
 
 1. **Pick a palette** matching the project tone from [the palette catalog](./references/palettes.md) or [data/palettes.json](./data/palettes.json):
-   - *Editorial, scientific, or SaaS portfolios:* `blueberry`, `azurite-quartz`, `eucalyptus-bark`, `pomegranate`, `lemon`
-   - *Bold creative, consumer, or campaign launches:* `dragonfruit`, `passionfruit`, `grape`, `strawberry`
-   - *Warm hospitality, craft, or friendly product UI:* `mango`, `peach`, `kiwi`
+   - *Editorial, scientific, or SaaS portfolios:* `blueberry`, `azurite-quartz`, `eucalyptus-bark`, `malachite-marble`, `cinnabar-limestone`, `kelp-seafoam`, `pomegranate`, `lemon`
+   - *Bold creative, consumer, or campaign launches:* `dragonfruit`, `passionfruit`, `grape`, `strawberry`, `blood-orange`
+   - *Warm hospitality, craft, or friendly product UI:* `mango`, `peach`, `kiwi`, `avocado`, `matcha-ricepaper`, `lavender-chalk`, `coral-sand`
+   - *Dark-mode developer tools, dashboards & nocturnal sites:* `obsidian-amber`, `midnight-pine`, `volcanic-basalt`, `deep-indigo`
 2. **Export ready-to-use tokens** with [scripts/check_contrast.py](./scripts/check_contrast.py):
    - CSS variables: `python scripts/check_contrast.py --id blueberry --format css`
    - Tailwind v4 `@theme`: `python scripts/check_contrast.py --id blueberry --format tailwind`

@@ -5,14 +5,17 @@ A reusable AI agent skill (`SKILL.md`) and WCAG-verified color token library bui
 ## What's Inside
 
 - `SKILL.md` — Instructions for AI coding agents (Antigravity, Claude Code, Cursor, Codex, etc.) to pick, apply, and contrast-check 4-role nature palettes.
-- `data/palettes.json` — 12 structured palettes (10 fruit palettes + 2 scientific/botanical palettes) with both original swatches and WCAG AA-verified UI tokens (`bg`, `surface`, `ink`, `muted`, `accent`, `accent_ink`, `highlight`).
+- `data/palettes.json` — 24 structured palettes (12 fruit, 3 scientific/mineral, 3 botanical, 2 coastal, and 4 dark-mode nature palettes) with both original swatches and WCAG AA-verified UI tokens (`bg`, `surface`, `ink`, `muted`, `accent`, `accent_ink`, `highlight`).
 - `references/palettes.md` — Quick reference catalog and bright-accent usage guidance.
 - `scripts/check_contrast.py` — Zero-dependency Python script to validate WCAG 2.1 contrast ratios and export CSS variables or Tailwind v4 `@theme` blocks.
 
-## Palettes Included
+## Palettes Included (24)
 
-- **Fruit Palettes:** Blueberry, Kiwi, Pomegranate, Mango, Dragonfruit, Peach, Passionfruit, Lemon, Grape, Strawberry
-- **Scientific & Botanical Palettes:** Azurite & Quartz, Eucalyptus & Bark
+- **Fruit Palettes (12):** Blueberry, Kiwi, Pomegranate, Mango, Dragonfruit, Peach, Passionfruit, Lemon, Grape, Strawberry, Avocado, Blood Orange
+- **Scientific & Mineral Palettes (3):** Azurite & Quartz, Malachite & Marble, Cinnabar & Limestone
+- **Botanical Palettes (3):** Eucalyptus & Bark, Matcha & Rice Paper, Lavender & Chalk
+- **Coastal Palettes (2):** Kelp & Seafoam, Coral & Sand
+- **Dark-Mode Nature Palettes (4):** Obsidian & Amber, Midnight Pine, Volcanic Basalt, Deep Indigo & Mist
 
 ## Installation
 
